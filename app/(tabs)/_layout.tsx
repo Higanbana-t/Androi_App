@@ -24,6 +24,34 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
+        name="text-display"
+        options={{
+          title: 'Nhập Text',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="text.bubble" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="counter"
+        options={{
+          title: 'Đếm',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="hand.tap" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="weather"
+        options={{
+          title: 'Thời Tiết',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="cloud.sun" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="todo"
+        options={{
+          title: 'Todo',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="checklist" color={color} />,
+        }}
+      />
+      <Tabs.Screen
         name="explore"
         options={{
           title: 'Explore',
